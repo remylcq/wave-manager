@@ -7,11 +7,11 @@ Ce dossier est servi tel quel sur le site (`lawave.fr/manager/`) ; la page `#man
 
 ## Mettre à jour le jeu
 
-Le projet Unity est dans `E:\Projets\LabelTycoon` (Unity 6000.3.31f1). Depuis ce projet :
+Le projet Unity est dans `D:\Projets\LabelTycoon` (Unity 6000.3.31f1). Depuis ce projet :
 
 ```powershell
-unity build E:\Projets\LabelTycoon --target WebGL --execute-method Construire.WebGL   # Editor fermé
-copy E:\Projets\LabelTycoon\Build\WebGL\Build\* manager\Build\
+unity build D:\Projets\LabelTycoon --target WebGL --execute-method Construire.WebGL   # Editor fermé
+copy D:\Projets\LabelTycoon\Build\WebGL\Build\* D:\Projets\WaveManagerSite\Build\
 ```
 
 Les personnages du créateur viennent de `outils/personnages/wm/` (voir son `LISEZMOI.md`) ; leur validation côté serveur est dans `sql/wave-manager-perso.sql`.
