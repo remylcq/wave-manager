@@ -20,11 +20,18 @@
   @media (prefers-reduced-motion: reduce) { #ondes i { animation:none; transform:scaleY(.6) } }
   #barre { width:min(320px, 70vw); height:6px; background:#272c3c; border-radius:3px; overflow:hidden; }
   #barre i { display:block; height:100%; width:0; background:#528bf5; border-radius:3px; transition:width .2s; }
+  #tourne { display:none; position:absolute; inset:0; z-index:5; flex-direction:column; align-items:center; justify-content:center; gap:18px; padding:24px; box-sizing:border-box; text-align:center; color:#eef0f6; background:#0b0d14; }
+  #tourne b { font-size:19px } #tourne span { color:#a3aabd; font-size:14px; line-height:1.45; max-width:260px }
+  #tourne i { width:34px; height:58px; border:3px solid #528bf5; border-radius:8px; animation:tourne 2.4s ease-in-out infinite; }
+  @keyframes tourne { 0%, 25% { transform:rotate(0) } 60%, 100% { transform:rotate(-90deg) } }
+  @media (orientation:portrait) and (max-width:620px) and (pointer:coarse) { #tourne { display:flex } }
+  @media (prefers-reduced-motion: reduce) { #tourne i { animation:none; transform:rotate(-90deg) } }
   #texte { color:#a3aabd; font-size:14px; min-height:20px; }
 </style>
 </head>
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
+<div id="tourne"><i aria-hidden="true"></i><b>Tourne ton téléphone</b><span>Wave Manager se joue couché, en plein écran.</span></div>
 <div id="charge" role="status">
   <div id="ondes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <h1>WAVE MANAGER</h1>
